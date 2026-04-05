@@ -1,0 +1,40 @@
+.gitignore配置文件
+
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+*.db
+
+# Virtual environments
+ll_env/
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Django
+*.log
+local_settings.py
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Others
+*.bak
+*.tmp
+*.temp

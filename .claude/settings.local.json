@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker exec:*)",
+      "Bash(docker compose:*)",
+      "Bash(curl -s http://localhost:8000/api/meta/enums)",
+      "Bash(curl -s http://localhost:8080)",
+      "Bash(curl:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}

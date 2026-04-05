@@ -1,0 +1,2 @@
+-- 若已有库表 users.email 为 NOT NULL，执行一次以兼容「客户仅填电话」：
+-- ALTER TABLE users MODIFY COLUMN email VARCHAR(128) NULL;
